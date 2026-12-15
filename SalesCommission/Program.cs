@@ -40,7 +40,24 @@ if (isValid)
     // ========== CALCULATIONS ==========
     decimal netSales = grossSales - returnedProducts;
     decimal targetAchievement = netSales / monthlyTarget * 100m;
+    string performanceStatus;
 
+    if (targetAchievement >= 150m)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (targetAchievement >= 100m)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (targetAchievement >= 50m)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
     decimal commissionRate;
 
     if (targetAchievement < 50m)
@@ -92,6 +109,7 @@ if (isValid)
     Console.WriteLine($"Net Sales: {netSales:N2} EGP");
     Console.WriteLine($"Monthly Target: {monthlyTarget:N2} EGP");
     Console.WriteLine($"Target Achievement: {targetAchievement:N2}%");
+    Console.WriteLine($"Performance Status: {performanceStatus}");
     Console.WriteLine($"Return Rate: {returnRate:N2}%");
     Console.WriteLine($"Commission Rate: {commissionRate:N2}%");
     Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
