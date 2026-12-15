@@ -47,14 +47,6 @@ if (isValid)
     {
         commissionRate = 0m;
     }
-    else if (targetAchievement < 75m)
-    {
-        commissionRate = 2m;
-    }
-    else if (targetAchievement < 100m)
-    {
-        commissionRate = 3m;
-    }
     else if (targetAchievement < 100m)
     {
         commissionRate = 2m;
