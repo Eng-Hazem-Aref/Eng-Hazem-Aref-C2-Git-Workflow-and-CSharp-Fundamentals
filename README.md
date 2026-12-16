@@ -1,2 +1,7 @@
-# Eng-Hazem-Aref-C2-Git-Workflow-and-CSharp-Fundamentals
-Assignment repo for assignment/1-16 ([C2] Git Workflow and CSharp Fundamentals)
+# SalesCommission
+
+A C# console application that calculates an employee's sales commission and monthly compensation.
+
+## How to run
+
+Open `SalesCommission/SalesCommission.csproj` in Visual Studio and run the project.
